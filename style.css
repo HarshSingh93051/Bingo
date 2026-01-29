@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e6dede;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+.container {
+    width: 360px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.heading {
+    text-align: center;
+    color: #976bff;
+    margin-bottom: 20px;
+}
+
+.card {
+    border: 2px solid #847d7d;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 16px;
+    position: relative;
+    transition: border 0.3s ease;
+}
+
+.card.active {
+    border-color: #3ead2b;
+    background: #fff6f7;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.card-header input {
+    margin-right: 10px;
+}
+
+.left {
+    flex-grow: 1;
+}
+
+.unit {
+    font-weight: bold;
+}
+
+.discount {
+    background: #2a9d3f;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-left: 6px;
+}
+
+.sub {
+    font-size: 12px;
+    color: #777;
+}
+
+.price {
+    font-weight: bold;
+}
+
+.popular {
+    position: absolute;
+    top: -10px;
+    right: 10px;
+    background: #367a21;
+    color: white;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.card-body {
+    display: none;
+    margin-top: 12px;
+}
+
+.card.active .card-body {
+    display: block;
+}
+
+.options .row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.options select {
+    flex: 1;
+    padding: 4px;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+    margin: 16px 0;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #1e6f13;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
